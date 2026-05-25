@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ernest Holdings</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#004080;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#022b52;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        .hero{
+            background:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200') center/cover;
+            height:400px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            background:rgba(0,0,0,0.6);
+            padding:20px;
+            border-radius:10px;
+            font-size:45px;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .about{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .services{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 2px 8px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            padding:15px;
+            color:#004080;
+        }
+
+        .card p{
+            padding:0 15px 20px;
+        }
+
+        .contact{
+            background:#004080;
+            color:white;
+            padding:40px;
+            margin-top:40px;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#022b52;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Ernest Holdings</h1>
+        <p>Civil & Building Contractors | Agro Dealer | Hardware | Car Hiring | Food Supplies</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to Ernest Holdings</h1>
+    </section>
+
+    <div class="container">
+
+        <section class="about" id="about">
+            <h2>About Us</h2>
+            <br>
+            <p>
+                Ernest Holdings is a Malawi-based company providing quality services in
+                construction, food supplies, car hiring, hardware distribution and agro-dealer services.
+                We are committed to professionalism, customer satisfaction and sustainable development.
+            </p>
+        </section>
+
+        <section id="services">
+            <h2 style="text-align:center; margin-bottom:30px;">Our Services</h2>
+
+            <div class="services">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200" alt="Construction">
+                    <h3>Construction</h3>
+                    <p>
+                        We provide civil engineering, bridge construction,
+                        building construction and maintenance services.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1200" alt="Foodstuffs">
+                    <h3>Foodstuffs Supply</h3>
+                    <p>
+                        Supplying quality food products including Irish potatoes,
+                        maize, beans and other agricultural produce.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200" alt="Car Hiring">
+                    <h3>Car Hiring</h3>
+                    <p>
+                        Reliable and affordable vehicle hiring services
+                        for projects, businesses and personal use.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?q=80&w=1200" alt="Hardware">
+                    <h3>Hardware</h3>
+                    <p>
+                        We supply building materials, tools,
+                        cement, roofing sheets and construction equipment.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=1200" alt="Agro Dealer">
+                    <h3>Agro Dealer</h3>
+                    <p>
+                        Supplying fertilizers, seeds, pesticides
+                        and farming equipment to farmers.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Information</h2>
+            <br>
+
+            <p><strong>Company:</strong> Ernest Holdings</p>
+            <p><strong>Address:</strong> Area 22, Behind LUANAR City Campus, Lilongwe, Malawi</p>
+            <p><strong>P.O Box:</strong> 30254, Lilongwe</p>
+            <p><strong>Email:</strong> ernest7838@gmail.com</p>
+            <p><strong>Phone:</strong> +265999311591 / +265991633183</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ernest Holdings. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
